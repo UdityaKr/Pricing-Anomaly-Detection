@@ -1,0 +1,10 @@
+Method,Anomalies
+IQR,340
+ZScore,66
+Modified Z,326
+Statistical,317
+Isolation Forest,34
+LOF,34
+DBSCAN,22
+One-Class SVM,31
+Consensus ML,25
